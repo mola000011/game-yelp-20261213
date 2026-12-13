@@ -2,6 +2,8 @@
 
 Writes a single one-star review, in UTF-8, to /output/entry.txt.
 Stdlib only; no arguments, no input, deterministic output.
+The joke: ninety-nine potions hoarded at one hit point, death
+rebranded as "saving them for later", and later is a loading screen.
 """
 
 import os
